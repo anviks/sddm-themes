@@ -1,0 +1,14 @@
+[SddmGreeterTheme]
+Name=Cold Boot
+Description=A curved CRT that runs a fake POST over your real hardware, echoes your password as scrolling hex, and collapses into the session when you get it right.
+Author=You
+License=GPL-3.0 (code), CC BY-SA 4.0 (Ultimate Oldschool PC Font Pack)
+Type=sddm-theme
+Version=0.1
+Website=
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=coldboot
+Theme-API=2.0
+QtVersion=6
